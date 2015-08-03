@@ -14,6 +14,8 @@ How to architect your projects so they will evolve and stand the test of time an
   * Get Prism
   * How it works
 
+***
+
 <hr />
 === WHAT IS PRISM? ===
 Framework for developing [http://en.wikipedia.org/wiki/Composite_application composite applications].
