@@ -19,24 +19,25 @@ How to architect your projects so they will evolve and stand the test of time an
 Framework for developing [composite applications](http://en.wikipedia.org/wiki/Composite_application).
 Take large applications and break it down to smaller more manageable pieces.
 It is specific to WPF, Silverlight and Windows Phone 7.
-Relies on design patterns to help promote [http://en.wikipedia.org/wiki/Loose_coupling loose coupling] and [http://en.wikipedia.org/wiki/Separation_of_concerns separation  of concern].<br />
+Relies on design patterns to help promote [loose coupling](http://en.wikipedia.org/wiki/Loose_coupling) and [separation  of concern](http://en.wikipedia.org/wiki/Separation_of_concerns).<br />
 some patterns are:
-  * [http://en.wikipedia.org/wiki/Dependency_injection dependency injection pattern]
-  * [http://en.wikipedia.org/wiki/Inversion_of_control Inversion of control pattern]
-  * [http://en.wikipedia.org/wiki/Command_pattern Command pattern]
-  * [http://en.wikipedia.org/wiki/Model_View_ViewModel Model View ViewModel MVVM pattern]
+  * [dependency injection pattern](http://en.wikipedia.org/wiki/Dependency_injection)
+  * [Inversion of control pattern](http://en.wikipedia.org/wiki/Inversion_of_control)
+  * [Command pattern](http://en.wikipedia.org/wiki/Command_pattern)
+  * [Model View ViewModel MVVM pattern](http://en.wikipedia.org/wiki/Model_View_ViewModel)
+
 just to name a few.
 
 <hr />
-=== BENEFITS ===
-  * *[http://en.wikipedia.org/wiki/Code_reuse REUSE]* - It was designed around architectural design patterns such as [http://en.wikipedia.org/wiki/Separation_of_concerns separation of concerns] and [http://en.wikipedia.org/wiki/Loose_coupling loose coupling] this allows Prism to provide you with many benefits. Most common benefit when using a framework is reuse, where you can build a component once and use it multiple times in a single application or cross applications and with Prism you take it a step further where you can build a component in WPF and use it in Silverlight so it is cross platforms.
-  * *[http://en.wikipedia.org/wiki/Extensible_programming EXTENSIBLE]* - allows you to add new capabilityes and more easely intergrate them to your system
-  * *FLEXIBLE* - can have components replaced with alternative implementations at runtime
-  * *[http://en.wikipedia.org/wiki/Team_programming TEAM DEVELOPMENT]* - with larger projects broken down too smaller components it allows for multiple group members to work in the project at the same time
-  * *[http://en.wikipedia.org/wiki/Software_quality QUALITY]* - Increases the quality of the code, because the application is broken down into smaller more manageable peaces, it allows common services and components to be fully tested.
+### BENEFITS 
+  * **[REUSE](http://en.wikipedia.org/wiki/Code_reuse)** - It was designed around architectural design patterns such as [separation of concerns](http://en.wikipedia.org/wiki/Separation_of_concerns) and [loose coupling](http://en.wikipedia.org/wiki/Loose_coupling) this allows Prism to provide you with many benefits. Most common benefit when using a framework is reuse, where you can build a component once and use it multiple times in a single application or cross applications and with Prism you take it a step further where you can build a component in WPF and use it in Silverlight so it is cross platforms.
+  * **[EXTENSIBLE](http://en.wikipedia.org/wiki/Extensible_programming)** - allows you to add new capabilityes and more easely intergrate them to your system
+  * **FLEXIBLE** - can have components replaced with alternative implementations at runtime
+  * **[TEAM DEVELOPMENT](http://en.wikipedia.org/wiki/Team_programming)** - with larger projects broken down too smaller components it allows for multiple group members to work in the project at the same time
+  * **[QUALITY](http://en.wikipedia.org/wiki/Software_quality)** - Increases the quality of the code, because the application is broken down into smaller more manageable peaces, it allows common services and components to be fully tested.
 
 <hr />
-=== GET PRISM ===
+### GET PRISM 
 You can get the Prism library from Microsoft patterns & practices in the following link
 
 http://compositewpf.codeplex.com/
@@ -51,30 +52,30 @@ What you need:
     * Windows Phone Developer Tools SDK
 
 <hr />
-=== DEMO INSTALLING PRISM ===
+### DEMO INSTALLING PRISM 
 just go through the wizard and unpack to a preferred location
 the binary's are located in the Bin folder and they are separated into they're associated platform Desktop, Phone, Silverlight, and you can reference them from there in your project.
-You can also run the !RegisterPrismBinaries.bin file in the root directory to register the binary's in Visual Studio so you don't have to browse for the bins. There are also great documentation that follows the install. There are also great examples and quickstarts that come with prism. Prism also ships with its source, the source code to prism library in the !PrismLibrary folder.
+You can also run the !RegisterPrismBinaries.bin file in the root directory to register the binary's in Visual Studio so you don't have to browse for the bins. There are also great documentation that follows the install. There are also great examples and quickstarts that come with prism. Prism also ships with its source, the source code to prism library in the PrismLibrary folder.
 
 <hr />
-=== BUILDING BLOCKS ===
-  * *Shell* - a template to define the structure of the UI, it contains Regions.
-  * *Regions* - Specify certain areas of the Shell as elements in which you are going to inject a View at runtime.
-  * *Modules* - A single major functional area at you application, ideally this module would not depend on other module to function properly. Modules will contain a number of Views.
-  * *Views* - Just a simple UI that the user interacts with. In Prism they are constructed using the MVVM design pattern.
-  * *Bootstrapper* - A class that initializes the Prism Application. Create and configure Module catalogs your container any region adapter mappings and where you create and initialize the Shell.
+### BUILDING BLOCKS 
+  * **Shell** - a template to define the structure of the UI, it contains Regions.
+  * **Regions** - Specify certain areas of the Shell as elements in which you are going to inject a View at runtime.
+  * **Modules** - A single major functional area at you application, ideally this module would not depend on other module to function properly. Modules will contain a number of Views.
+  * **Views** - Just a simple UI that the user interacts with. In Prism they are constructed using the MVVM design pattern.
+  * **Bootstrapper** - A class that initializes the Prism Application. Create and configure Module catalogs your container any region adapter mappings and where you create and initialize the Shell.
 
 <hr />
-=== APPLICATION DESIGN ===
+### APPLICATION DESIGN 
 
 <img src="http://s17.postimg.org/brbnpypjz/app.png" width="400px"></img>
 <img src="http://s23.postimg.org/b910ma8ez/prism.png" width="400px" />
 
 <hr />
-=== DEMO PRISM WALKTROUGH ===
+### DEMO PRISM WALKTROUGH 
 
-*Shell.xaml*
-{{{
+**Shell.xaml**
+```
 <Window x:Class="HelloWorld.Shell"
 	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
 	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
@@ -82,10 +83,10 @@ You can also run the !RegisterPrismBinaries.bin file in the root directory to re
 	Title="Hello World" Height="300" Width="300">
 	<ItemsControl Name="MainRegion" cal:RegionManager.RegionName="MainRegion" />
 </Window>
-}}}
+```
 
-*HelloWorldModule.cs*
-{{{
+**HelloWorldModule.cs**
+```
 using Microsoft.Practices.Prism.Modularity;
 using Microsoft.Practices.Prism.Regions;
 
@@ -106,10 +107,10 @@ namespace HelloWorldModule
     }
   }
 }
-}}}
+```
 
-*HelloWorldView.xaml*
-{{{
+**HelloWorldView.xaml**
+```
 <UserControl x:Class="HelloWorldModule.Views.helloWorldView"
 	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
 	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
@@ -117,10 +118,10 @@ namespace HelloWorldModule
 	  <TextBlock Text="Hello World" Foreground="Green" HorizontalAlignment="Center" VerticalAlignment="Center" FontFamily="Calibri" FontSize="24" FontWeight="Bold"></TextBlock>
 	</Grid>
 </UserControl>
-}}}
+```
 
-*Bootstrapeper.cs*
-{{{
+**Bootstrapeper.cs**
+```
 using System.Windows;
 using Microsoft.Practices.Prism.Modularity;
 using Microsoft.Practices.Unity;
@@ -151,11 +152,11 @@ namespace HelloWorld
     }
   }
 }
-}}}
+```
 
-*App.xaml.cs*
+**App.xaml.cs**
 
-{{{
+```
 using System.Windows;
 
 namespace HelloWorld
@@ -170,12 +171,12 @@ namespace HelloWorld
     }
   }
 }
-}}}
+```
 
 <hr />
-== 2. Bootstrapper and the Shell ==
+## 2. Bootstrapper and the Shell 
 
-=== WHAT IS THE BOOTSTRAPPER? ===
+### WHAT IS THE BOOTSTRAPPER? 
 
   * Initializes application - The bootstrapper is a class that is responsible for initializing the application.
   * Core Services - the first thing that is initialized. (non application specific services that are from prism the library)
@@ -189,12 +190,12 @@ namespace HelloWorld
   * Application specific services - Services that are specific to the application and common amongst all application modules.
 
 <hr />
-=== BOOTSTRAPPER PROCESS ===
+### BOOTSTRAPPER PROCESS 
 
 <img src="http://s12.postimg.org/f5m45v5ml/bootstrapper_process.png" />
 
 <hr />
-=== Demo Organize your Solution ===
+### Demo Organize your Solution 
   * Create new blank solution. Name "PrismDemo"
   * Open the project directory and create two folders
     * Libs -  Holds all the libraries that are going to be used in the application
@@ -215,7 +216,7 @@ namespace HelloWorld
     * Create Business folder
 
 <hr />
-=== Demo Create a Unity Bootstrapper ===
+### Demo Create a Unity Bootstrapper 
 
 Add a reference to to the Prism library bins;
   * Microsoft.Practices.Prism.dll
@@ -227,34 +228,36 @@ Next add a class to the Demo project, this is going to be the bootstrapper class
   * let it inherit the UnityBootstrapper
   * implement the abstract members
   * delete the MainWindow from the Demo project
-  * in App.Xaml remove the {{{ StartupUri="MainWindow.xaml" }}} line
+  * in App.Xaml remove the  `StartupUri="MainWindow.xaml"`  line
   * in App.xaml.cs we  override the OnStartup method
-{{{ 
+
+``` 
 protected override void Onstartup(StartupEventArgs e)
 {
 	base.OnStartup(e);
 	Bootstrapper bootstrapper = new Bootstrapper();
 	bootstrapper.Run();
 }
-}}}
+```
 
 <hr />
-=== What is the Shell? ===
+### What is the Shell? 
   * Main window/Page - Where the primary user interface content is contained
   * "Master Page" - Similar to Master Page in ASP.NET, used as a template to define the overall appearance for the application.
   * Contains Regions - Shell contains regions in which views will be injected to at runtime
 
 <hr />
-=== Demo Create a Unity shell ===
+### Demo Create a Unity shell 
 
   * add Window (WPF) to the Demo project name it Shell
-  * add {{{ <TextBlock Text="Hello World" /> }}} to the Shell
+  * add `<TextBlock Text="Hello World" />` to the Shell
   * remove the height and width settings from the Shell
-  * add {{{ using Microsoft.Practises.Unity }}} statement to the Bootstrapper
-  * replace the code in the CreateShell method {{{ return Container.Resolve<Shell>(); }}}
-    * {{{ Resolve<T> }}} comes from the Microsoft.Practises.Unity
+  * add `using Microsoft.Practises.Unity `statement to the Bootstrapper
+  * replace the code in the CreateShell method `return Container.Resolve<Shell>();` 
+    * `Resolve<T>` comes from the Microsoft.Practises.Unity
   * override the InitializeShell method in the Bootstrapper
-{{{
+
+```
 protected override void InitializeShell()
 {
 	base.InitializeShell();
@@ -263,12 +266,12 @@ protected override void InitializeShell()
 
 	App.Current.MainWindow.Show();
 }
-}}}
+```
 
 <hr />
-== 3. Regions ==
+## 3. Regions
 
-=== Introduction ===
+### Introduction 
 These are the discussion in this section.
   * What are Regions? - What are they and what role do they play in our application
   * RegionManager - how it manages the regions in our Prism application
@@ -276,7 +279,7 @@ These are the discussion in this section.
   * Create a Custom Region -  how to create a custom region, these are needed for regions that Prism does not support
 
 <hr />
-=== What are Regions? ===
+### What are Regions? 
   * "Placeholder" for dynamic content that is going to be presented in the UI or in the Shell.Named location that you can define where a View will appear.
 
 <img src="http://s16.postimg.org/z7wwjn9j9/region.png" width="400" /><br>
@@ -291,11 +294,11 @@ These regions define areas of the UI where we're gonna inject a view. Each regio
   * implements IRegion - Region implements the IRegion interface
 
 <hr />
-=== Region Manager ===
+### Region Manager 
 is responsible for managing the regions in the application.<br> It does it by:
   * Maintains collection of regions - creates new regions for controls
   * Provides a RegionName attached property - used to create regions by applying the attach property to the host control, can be done through XAML or code.
-  * Maps RegionAdapter to controls - responsible for associating region with the host control. in order to expose a UI control as a region it must have a region adapter, and each region adapter adapts a specific type of UI control.<br> *Prism Region Adapters*
+  * Maps RegionAdapter to controls - responsible for associating region with the host control. in order to expose a UI control as a region it must have a region adapter, and each region adapter adapts a specific type of UI control.<br> **Prism Region Adapters**
     * ContentControlRegionAdapter
     * ItemsControlRegionAdapter
     * SelectorRegionAdaptor
@@ -303,11 +306,12 @@ is responsible for managing the regions in the application.<br> It does it by:
   * Provides a RegionContext attached property -  similar to dataContext in XAML, it allows you to propagate its data down the visual tree. Technik used to share data between a parent view and a child view that are hosted within a region.
 
 <hr />
-=== Demo Creating Regions ===
+### Demo Creating Regions 
 
 Create a new project in the Modules folder Name it ModuleA, in that module there are two Views.
   * ContentView.xaml
-{{{
+
+```
 <UserControl x:Class="ModuleA.ContentView"
              xmlns="http://schemas.microsoft.com/winfx/2006/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
@@ -319,9 +323,11 @@ Create a new project in the Modules folder Name it ModuleA, in that module there
     <TextBlock Text="Content" VerticalAlignment="Center" HorizontalAlignment="Center />
   </Grid>
 </UserControl>
-}}}
+```
+
   * toolbarview.xaml
-{{{
+
+```
 <UserControl x:Class="ModuleA.ToolbarView"
              xmlns="http://schemas.microsoft.com/winfx/2006/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
@@ -331,9 +337,11 @@ Create a new project in the Modules folder Name it ModuleA, in that module there
              d:DesignHeignt="300" d:DesingWidth="300">
   <Button Content="Toolbar Item" />
 </UserControl>
-}}}
+```
+
   * open Shell.xaml and replace the grid with DockPanel and with in the DockPanel add a ContentControl because the items we are going to inject into the Views are single instance. Thats why we use ContentControl as our region host.
-{{{
+
+```
 // Add a namespace to the Shell
 xmlns:prism="http://www.codeplex.com/prism"
  
@@ -341,9 +349,11 @@ xmlns:prism="http://www.codeplex.com/prism"
   <ContentControl DockPanel.Dock="Top" prism:RegionManager.RegionName="ToolbarRegion" />  // we user the prism RegionName to identify the content controls as regions.
   <ContentControl prism:RegionManager.RegionName="ContentRegion" />
 </Dockpanel>
-}}}
+```
+
   * In the ModuleA project Create ModuleAModule.cs class and put the below code in it:
-{{{
+
+```
 using Microsoft.Practices.Prism.Modularity;
 using Microsoft.Practices.Unity;
 using Microsoft.Practices.Prism.Regions,
@@ -368,10 +378,12 @@ namespace ModuleA
     }
   }
 }
-}}}
+```
+
   * Now lets change this a little bit to get rid of the "magic string" like "ToolbarRegion" and "ContentRegion" and create constans instead
   * Add a class the the Demo.Infrastructure project, Name RegionNames.cs
-{{{
+
+```
 namespace Demo.Infrastructure
 {
   public class RegionNames
@@ -380,44 +392,54 @@ namespace Demo.Infrastructure
     public static string ContentRegion = "ContentRegion";
   }
 }
-}}}
+```
+
   * Open the Shell.xaml and add a namespace
-{{{
+
+```
 xmlns:inf="Demo.Infrastructure;assembly=Demo.Infrastructure"
-}}}
+```
+
   * And change how we set the region name
-{{{
+
+```
 <ContentControl DockPanel.Dock="Top" prism:RegionManager.RegionName="{x:Static inf:RegionNames.ToolbarRegion}" />
-}}}
+```
+
   * And do the same for ContentRegion
   * Open the ModuleAModule.cs and change the region names there to.
-{{{
+
+```
 using Demo.Infrastructure;
 
 _regionManager.RegisterViewWithRegion(RegionNames.ToolbarRegion, typeof(ToolbarView));
-}}}
+```
+
   * Now we can change the layout of the Shell without having to change any thing else.
-{{{
+
+```
 DockPanel.Dock="Bottom"
-}}}
+```
+
   * Now we are going add multiple item in the ToolbarRegion so we need to change from ContentControl to ItemsControl
   * To simulate this go to ModuleAModule and change how we register the ToolbarRegion with the manager.
-{{{
+
+```
 IRegion region = _regionManager.Regions[RegionNames.ToolbarRegion];
 region.add(_container.Resolve<ToolbarView>());
 region.add(_container.Resolve<ToolbarView>());
 region.add(_container.Resolve<ToolbarView>());
 region.add(_container.Resolve<ToolbarView>());
 region.add(_container.Resolve<ToolbarView>());
-}}}
+```
 
 <hr />
-=== Custom Region ===
+### Custom Region
 
 When you have a third party control or a custom control as your region host, but it has to support one of the region adapters provided by prism but if that is not the case then we can create our own custom region adapter.
 
 how to create custom region:
-  * Derive from {{{RegionAdapterBase<T>}}} - Create a class that derives from region adapter base
+  * Derive from `RegionAdapterBase<T>` - Create a class that derives from region adapter base
   * Implement CreateRegion method -  and return one of the three objects
     * SingleActiveRegion -  allows one active view, used for content controls
     * AllActiveRegion - keeps all the views in it active, deactivation of views are not allowed, used for items controls
@@ -426,12 +448,12 @@ how to create custom region:
   * Register your adapter
 
 <hr />
-=== Custom Region ===
+### Custom Region 
 
 When you have a third party control or a custom control as your region host, but it has to support one of the region adapters provided by prism but if that is not the case then we can create our own custom region adapter.
 
 how to create custom region:
-  * Derive from {{{RegionAdapterBase<T>}}} - Create a class that derives from region adapter base
+  * Derive from `RegionAdapterBase<T>` - Create a class that derives from region adapter base
   * Implement CreateRegion method -  and return one of the three objects
     * SingleActiveRegion -  allows one active view, used for content controls
     * AllActiveRegion - keeps all the views in it active, deactivation of views are not allowed, used for items controls
@@ -440,10 +462,11 @@ how to create custom region:
   * Register your adapter - register the adapter with bootstrapper
 
 <hr />
-=== Demo Create a custom Region ===
+### Demo Create a custom Region 
 
   * Add a class to the Demo.Infrastructure project and name it StackPanelRegionAdapter
-{{{
+
+```
 using Microsoft.Practices.Prism.Regions;
 using System.Windows.Controls;
 
@@ -477,10 +500,10 @@ namespace Demo.Infrastructure
     }
   }
 }
-}}}
+```
 
   * Open Bootstrapper and override method ConfigureRegionAdapterMappings
-{{{
+```
 using Microsoft.Practices.Prism.Regions;
 using Demo.Infrastructure;
 
@@ -490,18 +513,19 @@ protected override Microsoft.Practices.Prism.Regions.RegionAdapterMappings Confi
   mappings.RegisterMappings(typeof(StackPanel), Containter.Resolve<StackPanelRegionAdapter>());
   return mappings;
 }
-}}}
+```
+
   * Change the content control in the Shell from DockPanel to StackPanel
 
 Steps involved in creating custom region
-  # change the control host to StackPanel
-  # Create StackPanelRegionAdapter
-  # Register the adapter in Bootstrapper
+  1. change the control host to StackPanel
+  2. Create StackPanelRegionAdapter
+  3. Register the adapter in Bootstrapper
 
 <hr />
-== 4. Modules ==
+## 4. Modules 
 
-=== Introduction ===
+### Introduction 
 
 This section will explain how to take the views and logic out of a large application and break them down into a smaller peaces called Modules and use the in the Prism application.
   * What is a Module?
@@ -510,7 +534,7 @@ This section will explain how to take the views and logic out of a large applica
   * Initializing Modules
 
 <hr />
-=== What is a Module? ===
+### What is a Module? 
 
   * Building block of a Prism application, a package that bundles up all the functionality and resources for a portion of the overall application.
 
@@ -530,7 +554,7 @@ We want to identify the major functional areas of our application and start brea
   * Class that implements IModule - each module has a class that implements the IModule interface and that is what identifies it as a module to the Prism library, it has a single method in it called Initialize, which is responsible for initializing the module and integrating it into the Prism application. 
 
 <hr />
-=== Demo Creating a Module ===
+### Demo Creating a Module 
 
   * Add a WPF User Control Library into the solutions module folder, call it ModuleA and save it to the module folder in our directory structure.
   * delete the UserControl
@@ -539,7 +563,7 @@ We want to identify the major functional areas of our application and start brea
   * it has to be public and implement the IModule and the Initialize method
 
 <hr />
-=== Registering Discovering Modules ===
+### Registering Discovering Modules 
 
 Module Lifetime - first we start by:
   * Register Modules
@@ -554,7 +578,7 @@ There are some options on how to register the modules with the ModuleCatalog:
   * Disk (WPF) - Use a directory on a disk and the application discovers the modules at runtime and we don't need to specify them in a file
 
 <hr />
-=== Loading Modules ===
+### Loading Modules 
 
 the next process in the module lifetime
   * ~~Register Modules~~ - done
@@ -576,11 +600,11 @@ Guidelines for Loading Modules
 When we are designing our modules consider how we are breaking the application up, consider common usage scenarios or application startup times, that will help us how to configure our module for downloading and initialization
 
 <hr />
-=== Demo Register Load Modules in Code ===
+### Demo Register Load Modules in Code 
 
 Here we are going to override the ConfigureModuleCatalog method in the Bootstrapper, and we need to add a reference to the module and a using statement in the Bootstrapper.
 
-{{{
+```
 protected override void ConfigureModuleCatalog()
 {
   Type moduleAType = typeof(ModuleAModule);
@@ -591,89 +615,98 @@ protected override void ConfigureModuleCatalog()
     InitializationMode = InitializationMode.WhenAvailable
   });
 }
-}}}
+```
 
 <hr />
-=== Demo Register Load Modules from Directory ===
+### Demo Register Load Modules from Directory 
 
 To setup the Prism application to load the modules from a directory, we modify the Bootstrapper by overriding the CreateModuleCatalog method.
 
-
-{{{
+```
 protected override void CreateModuleCatalog()
 {
   return new DirectoryModuleCatalog() { ModulePath = @".\Modules" };
 }
-}}}
+```
 
 We need to make sure that we are pointing to a valid directory.
 If we want to see it work then copy a module dll to that directory.
 To define the ModuleName and Initialization method we use attributes.
-{{{
+
+```
 [Module(ModuleName="ModuleA", OnDemand=true)]
 public class ModuleAModule : IModule
-}}}
+```
 
 By default the initialization method is going to be when available but we can change it to OnDemand in that Module attribute. If that module has some dependencies then we use this code.
-{{{
+
+```
 [ModuleDependency("")]
 public class ModuleAModule : IModule
-}}}
+```
 
 <hr />
-=== Demo Register Load Modules from XAML ===
+### Demo Register Load Modules from XAML 
 
 Add a Resource Dictionary (WPF) to the shell project name it XamlCatalog. In the properties for the file set the "Build Action" to Resource. Add a namespace 
-{{{
+
+```
 xmlns:Modularity="Microsoft.Practices.Prism.Modularity;assembly=Microsoft.Practices.Prism"
-}}}
+
+```
 
 Replace the ResourceDictionary tags with Modularity:ModuleCatalog.
 Next we add a new ModuleInfo declaration
-{{{
+
+```
 <Modularity:ModuleInfo Ref="file://ModuleA.dll" ModuleName="ModuleA" ModuleType="ModuleA.ModuleAModule, ModuleA, Version=1.0.0.0" InitializationMode="WhenAvailable" />
-}}}
+```
 
 The end result
-{{{
+
+```
 <Modularity:ModuleCatalog xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
 	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
 	xmlns:Modularity="Microsoft.Practices.Prism.Modularity;assembly=Microsoft.Practices.Prism">
   <Modularity:ModuleInfo Ref="file://ModuleA.dll" ModuleName="ModuleA" ModuleType="ModuleA.ModuleAModule, ModuleA, Version=1.0.0.0" InitializationMode="WhenAvailable" />
 </Modularity:ModuleCatalog>
-}}}
+```
 
 Next we open the Bootstrapper and override the CreateModuleCatalog method.
-{{{
+
+```
 protected override IModuleCatalog CreateModuleCatalog()
 {
   return Microsoft.Practices.Prism.Modularity.ModuleCatalog.CreateFromXaml(new Uri("/Demo;component/XamlCatalog.xaml", UriKind.Relative));
 }
-}}}
+```
 
 We need to copy the module to the root of the application for this to work. Would be a good idea to create a build action to copy the modules to the application root folder
 
 <hr />
-=== Demo Register Load Modules from App.config File ===
+### Demo Register Load Modules from App.config File 
 
 We start by overriding the CreateModuleCatalog method in the Bootstrapper.
-{{{
+
+```
 protected override IModuleCatalog CreateModuleCatalog()
 {
   return new ConfigurationModuleCatalog();
 }
-}}}
+```
 
 Add App.config file to the shell project. Add configSection tag to the App.config, create a new section and give it the name "modules" and the type "Microsoft.Practices.Prism.Modularity.ModulesConfigurationSection, Microsoft.Practices.Prism".
 Now we can define the modules
-{{{
+
+```
 <modules>
   <module assemblyFile="Modules/ModuleA.dll" moduleType="ModuleA.ModuleAModule, ModuleA, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" moduleName="ModuleA" startupLoaded="true" />
 </modules>
-}}}
+```
 
 end result:
-{{{
+
+```
 <?xml version="1.0" encoding="utf-8" ?>
 <configuration>
   <configuration>
@@ -683,22 +716,24 @@ end result:
     <module assemblyFile="Modules/ModuleA.dll" moduleType="ModuleA.ModuleAModule, ModuleA, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" moduleName="ModuleA" startupLoaded="true" />
   </modules>
 </configuration>
-}}}
+```
 
 Open ModuleAModule and add a code to show MessageBox when the module initializes.
-{{{
+
+```
 MessageBox.Show("ModuleA Loaded");
-}}}
+```
 
 And lets create a post build event and go to ModuleA project properties, select the Build Events tab and put this command in the Post-build event command line: box.
-{{{
+
+```
 xcopy "$(TargetDir)*.*" "$(SolutionDir)Src\Demo\bin\$(ConfigurationName)\Modules\" /Y
-}}}
+```
 
 This command is going to copy the output of the ModuleA project into the Modules folder of our shell project.
 
 <hr />
-=== Initializing Modules ===
+### Initializing Modules 
 
 The last thing in the Module Lifetime is the Initialization.
   * ~~Register Modules~~
@@ -707,7 +742,7 @@ The last thing in the Module Lifetime is the Initialization.
   * Initialize Modules
 <img src="http://s13.postimg.org/6l1fhqlif/module_lifetime.png" width="300px" />
 
-*Initializing Modules*
+**Initializing Modules**
   * IModule.Initialize()
   * Register types
   * Subscribe to services or events
@@ -719,7 +754,7 @@ The Initialize method is where we write the code that is going to Register our t
 
 <hr />
 
-== 5. Views ==
+## 5. Views 
 In this section we go over how Views work.
   * What is a View?
   * View Composition
@@ -727,7 +762,7 @@ In this section we go over how Views work.
   * View Injection
 
 <hr />
-=== What is a View? ===
+### What is a View? 
 
   * Portion of the user interface -  smaller unit of the user interface which encapsulates a piece of functionality and decoupled from other parts of the User Interface.
 
@@ -747,7 +782,7 @@ Even though the user sees one cohesive view it is composed of many views.
   * Patterns not required
 
 <hr />
-=== Demo Creating a View ===
+### Demo Creating a View 
 
 Now we are going to create toolbarView and contentView. We begin by adding these views to the module "ModuleA".
 
@@ -762,7 +797,7 @@ Now we are going to create toolbarView and contentView. We begin by adding these
   * Now create a public constructor that takes in IUnityContainer parameter and let the class variable of IUnityContainer take the value of the constructor variable.
   * Now we can register our views with the container in the Initialize method.
 
-{{{
+```
 using Microsoft.Practices.Unity;
 
 namespace ModuleA
@@ -782,12 +817,12 @@ namespace ModuleA
     }
   }
 }
-}}}
+```
 
-Whats happening here is when the module is created, Prism recocnizes that we are asking for IUnityContainer and provides us with one, once we have that container the Initialize mothod is going to be called and we start registering our Types with the container, once the types are registered with our container we can start using them with our module.
+Whats happening here is when the module is created, Prism recognizes that we are asking for IUnityContainer and provides us with one, once we have that container the Initialize method is going to be called and we start registering our Types with the container, once the types are registered with our container we can start using them with our module.
 
 <hr />
-=== Demo Creating a View (MVVM) ===
+### Demo Creating a View (MVVM) 
 
 Now we are going to change the views in this module to use the MVVM design pattern.
 
@@ -803,7 +838,8 @@ Now we are going to change the views in this module to use the MVVM design patte
   * Add reference to the Demo.Infrastructure project and the namespace
   * Now let the IContentAView inherit the IView
   * Open the ContentA.xaml.cs code behind file and let it inherit the IContentAView and implement it
-{{{
+
+```
 public Demo.Infrastructure.IViewModel ViewModel
 {
   get
@@ -815,12 +851,13 @@ public Demo.Infrastructure.IViewModel ViewModel
     DataContext = value;
   }
 }
-}}}
+```
 
   * open IContentViewViewModel and let it inherit the IViewModel and implement it
   * Now lets create our ViewModel add a new class and name it ContentAViewViewModel, make sure its public and let it implement the IContentAViewViewModel
   * Now we create a constructor
-{{{
+
+```
 public Demo.Infrastructure.IView View { get; set; }
 
 public ContentAViewViewModel(IContentAView view)
@@ -828,21 +865,21 @@ public ContentAViewViewModel(IContentAView view)
   View = view;
   View.ViewModel = this;
 }
-}}}
-
+```
 
 So what's going to happen is when this ViewModel is resolved for our container it is going to see that we are asking for a view of Type IContentAView, when we get the view we are going to set the ViewModel to the current instance and when that happens the setter on the ViewModel property of the ContentA view will set the DataContext to that instance of the ViewModel, that is what binds the View and the ViewModel. But we have to register our types with our container.
 
 Open ModuleAModule class and change the initialize method
-{{{
+
+```
 _container.RegisterType<IContentAView, ContentA>();
 _container.RegisterType<IContentAViewViewModel, ContentAViewViewModel>();
-}}}
+```
 
 So whenever we ask for IContentAViewViewModel the container will resolve an instance of ContentAViewViewModel for us
 
 <hr />
-=== Demo Creating a View (MVVM) - View First ===
+### Demo Creating a View (MVVM) - View First 
 
 In the previous demo we implemented the MVVM pattern in our Prism application using a ViewModel first approach, that is where the ViewModel is responsible for instantiating the View. Now lets take a look at more common View first approach that is when the View is responsible for instantiating the ViewModel.
 
@@ -854,7 +891,8 @@ In the previous demo we implemented the MVVM pattern in our Prism application us
   * Add a new class to ModelA and name it ContentAViewViewModel, should be public and implement IContentAViewViewModel
   * Add a constructor to the class 
   * Open the code behind for the ContentA view and implement the IView interface
-{{{
+
+```
 public IViewModel ViewModel
 {
   get
@@ -866,22 +904,24 @@ public IViewModel ViewModel
     DataContext = value;
   }
 }
-}}}
+```
+
   * Add a parameter of the type IContentAViewViewModel to the constructor and set the ViewModel to that parameter.
 
 So what's going to happen is when we create an instance of this View, the view will create an instance of the IContentAViewViewModel and when that instance is created we are assigning that instance to the ViewModel property which is setting the DataContext to that instance. Thats where the binding between the ViewModel and the View is occurring
 
   * Lastly we need to register our types
-{{{
+
+```
 _container.RegisterType<ToolbarA>();
 _container.RegisterType<ContentA>();
 _container.RegisterType<IContentAViewViewModel, ContentAViewViewModel>();
-}}}
+```
 
 In the implementation we don't need to register our interface for the views.
 
 <hr />
-=== View Composition ===
+### View Composition 
   * Constructing of a view - simply the process of constructing a view
   * Made up of many visual elements - made up of many visual elements that are loosely coupled and are often contained within the module. As these elements are created and loaded they will be displayed in regions.
   * Displayed in Regions - which is normally hosted by the Shell and you can create and display these elements either automatically thru discovery or programmatically trug View injection
@@ -889,7 +929,7 @@ In the implementation we don't need to register our interface for the views.
   * View Injection
 
 <hr />
-=== View Discovery ===
+### View Discovery 
 
   * Views added automatically - With view discovery views are added to the region automatically. To enable view discovery we need to setup relationship in the region view registry between a region name and the type of view. To do this we call the RegionManager.RegisterViewWithRegion(name, type) pass in the name of the region and pass in the type.
   * RegionManager.RegisterViewWithRegion(name, type) -  typically this is done when the module initializes or when a user performs an action.
@@ -897,25 +937,26 @@ In the implementation we don't need to register our interface for the views.
   * No explicit control -  Side effect of this behaviour it we don't have explicit control of when to load and display a view inside a region
 
 <hr />
-=== Demo View Discovery ===
+### Demo View Discovery 
 
 How to implement View discovery:
   * Open ModuleAModule class and we need to get a reference to the regionManager so we add an IRegionManager parameter to the constructor
   * add a private class variable of the type IRegionManager
   * And the class variable takes the value of the constructor variable
   * now we enable view discovery for the toolbarView
-{{{
+
+```
 _container.RegisterType<ToolbarA>();
 _container.RegisterType<IContentAView, ContentA>();
 _container.RegisterType<IContentAViewViewModel, ContentAViewViewModel>();
 
 _manager.RegisterViewWithRegion(RegionName.ToolbarRegion, typeof(ToolbarA));
-}}}
+```
 
 Now when ever the region is created the region will automatically initialize and instantiate our Toolbar item. As you can see we have very limited control on how and when the toolbar is instantiated and displayed.
 
 ----
-=== View Injection  ===
+### View Injection  
 
   * View added programmatically - with the view injection views are added programmatically. This can also be done when a module initializes or as a result of user action. We can achieve view injection couple of different ways.
   * RegionManager.Region["Name"].Add(view, name) -  ["Name"] is the index of region name and pass in a view and the name of the view.
@@ -927,13 +968,13 @@ Now when ever the region is created the region will automatically initialize and
   * Can't add View to Region that hasn't been created - keep in mind that we can't add a view to a region that hasn't been created, with view discovery a view is automatically created when a region is created, but with view injection we have to be more aware of what regions have been created before we try to inject our view into it.
 
 ----
-=== Demo View Injection ===
+### Demo View Injection 
 
 View injection gives us much more control on how and when views are created and displayed.
 
   * Open ModuleAModule class
 
-{{{
+```
 public void Initialize()
 {
   _container.RegionType<ToolbarA>();
@@ -952,34 +993,37 @@ public void Initialize()
   // And with the instance of the region we can add View
   // and Activate the view, getting the activeViews, Behaviors, Deactivation. So we have much more control over the region and the views with in that region
 }
-}}}
+```
 
   * Open IContentViewViewModel interface and add a string property named Message
   * Open ContentAViewViewModel and implement that change. Ideally we want our ViewModels to implement the INotifyPropertyChange interface and on the setter call the IPropertyChangeEvent.
   * Open the ContentA.XAML and set the text to bind to the message.
-{{{
+
+```
 <TextBlock Text="{Binding Message}" FontSize="38" />
-}}}
+```
+
   * Now in the ModuleAModule we can sett the ViewModel Message
 
-{{{
+```
 var vm = _container.Resolve<IContentAViewViewModel>();
 vm.Message = "First View";
 IRegion region = _manager.Regions[RegionNames.ContentRegion];
 region.Add(vm.View);
-}}}
+```
 
   * Now lets create another View and add it to the same region
-{{{
+
+```
 var vm2 = _container.Resolve<IContentAViewViewModel>();
 vm2.Message = "Second View";
 
 region.Deactivate(vm.View);
 region.add(vm2.View);
-}}}
+```
 
 ----
-== 6. Commands ==
+## 6. Commands 
 When building a Prism application we divide the application into individual, loosely coupled modules and sometimes it is necessary to communicate between those modules. To send data, user service or correspond to an action.
 In this section we go over how to communicate between modules and still maintain loose coupling.
 When we need to communicate between modules there are a couple of approaches that we can take:
@@ -989,7 +1033,7 @@ When we need to communicate between modules there are a couple of approaches tha
   * Region Context - 
 
 ----
-=== Commanding Overview ===
+### Commanding Overview
 
 The most common method of communication in a Prism is Commanding.
 What is Commanding:
@@ -1004,22 +1048,22 @@ In a Prism application the command handler is often a ViewModel and doesn't have
   * CompositeCommand - which allows us to combine multiple commands.
 
 ----
-=== DelegateCommand ====
+### DelegateCommand 
 
   * Uses delegates - A delegate command is a command that allows you to supply methods as delegates that will be invoked when the command is invoked.
   * Doesn't require a handler - Event handler is not required in the code behind.
   * Usually local - delegates are normally locally scoped, meaning they are created within the ViewModel, and the concerns of the delegate methods are within the context of that ViewModel.
-  * DelegateCommand or DelegateCommand{{{<T>}}} - Prism provides us with two delegate commands. the difference is that the Execute and CanExcute delegate methods for the delegate command will not accept a parameter for as the delegate command of {{{<T>}}} allows us to specify the type of parameter that the Execute and CanExcute methods parameter will be.
+  * DelegateCommand or `DelegateCommand<T>` - Prism provides us with two delegate commands. the difference is that the Execute and CanExcute delegate methods for the delegate command will not accept a parameter for as the delegate command of `<T>` allows us to specify the type of parameter that the Execute and CanExcute methods parameter will be.
 
 ----
-=== Demo Creating a DelegateCommand ===
+### Demo Creating a DelegateCommand 
 
 Lets take a look at how this application looks.
 
   * The Shell has two regions in it, StatusBarRegion and ContentRegion.
   * The Infrastructure project has a new ViewModelBase class, it implements the INotifyPropertyChanged and the IViewModel interfaces.
 
-{{{
+```
 public class : ViewModelBase : IViewModel, INotifyPropertyChanged
 {
   public IView View { get; set; }
@@ -1037,7 +1081,7 @@ public class : ViewModelBase : IViewModel, INotifyPropertyChanged
       PropertyChanged(this, new PropertyChangedEventArgs(propertyName));
   }
 }
-}}}
+```
 
 It has a basic constructor which wires up the view and the Views viewModel.
 
@@ -1045,7 +1089,7 @@ It has a basic constructor which wires up the view and the Views viewModel.
   * the StatusBar Module
   * and the People Module - it represents anything that has to do with people or a person. It has a single view in it which is a form which will be used to edit a single instance of a person class.
 
-{{{
+```
 <Grid xName="LayoutRoot" Background="White">
   <Grid.ColumnDefinitions>
     <ColumnDefinition Width="Auto" />
@@ -1070,11 +1114,11 @@ It has a basic constructor which wires up the view and the Views viewModel.
 
   <Button Grid.Row="4" Grid.ColumnSpan="2" Content="Save" Margin"10" />
 </Grid>
-}}}
+```
 
   * That person class has been defined in our Business project.
 
-{{{
+```
 public class Person : INotifyPropertyChanged, IDataErrorInfo
 {
   private string _firstName;
@@ -1164,17 +1208,19 @@ public class Person : INotifyPropertyChanged, IDataErrorInfo
     return (error);
   }
 }
-}}}
+```
 
 If we run the application you can see that it is a very simple form, it has some text elements and a save button. The functionality that we want to implement for this application, is when we click the save button we want the last updated date to reflect the date when this object was saved. Lets do that now.
 
   * Open PersonView.XAML and change the button element
-{{{
+
+```
 <Button Grid.Row="4" Grid.ColumnSpan="2" Content="Save" Margin="10" Command="{Binding SaveCommand}" />
-}}}
+```
 
   * The SaveCommand does not exist in the ViewModel so lets create it. Open the PersonViewModel.
-{{{
+
+```
 public class PersonViewModel : ViewModelBase, IPersonViewModel
 {
   // Here we add our DelegateCommand for the SaveCommand
@@ -1228,11 +1274,11 @@ public class PersonViewModel : ViewModelBase, IPersonViewModel
     };
   }
 }
-}}}
+```
 
+Now we can change the DelegateCommand to `DelegateCommand<T>`
 
-Now we can change the DelegateCommand to DelegateCommand{{{<T>}}}
-{{{
+```
 public DelegateCommand<object> SaveCommand { get; set; }
 
 // In the constuctor
@@ -1245,17 +1291,18 @@ private void Save(object value)
 }
 
 private bool CanSave(object value)
-}}}
+```
 
 We have to add a CommandParameter to the PersonView.XAML in the button attributes
-{{{
-<Button Grid.Row="4" Grid.Span="2" Content="Save" Margin="10" Command="{Binding SaveCommand}" CommandParameter="2"
-}}}
 
-Now when we run the application and click the button we add two years to the date. We have to have the parameter of the type object because the DelegateCommand{{{<T>}}} can't take types that are not nullable
+```
+<Button Grid.Row="4" Grid.Span="2" Content="Save" Margin="10" Command="{Binding SaveCommand}" CommandParameter="2"
+```
+
+Now when we run the application and click the button we add two years to the date. We have to have the parameter of the type object because the `DelegateCommand<T>` can't take types that are not nullable
 
 ----
-=== CompositeCommand ===
+### CompositeCommand 
 
   * Usually global - usually globally scoped commands that exist in the infrastructure class.
   * Multiple child commands - they contain multiple child commands, for example multiple views that need to be independently saved where we have save all button.
@@ -1264,12 +1311,13 @@ Now when we run the application and click the button we add two years to the dat
   * Supports enablement - and because compositeCommand support enablement by listening to the canExecuteChanged event of each registered child command if any call to the canExecute returns false in a child command the compositeCommand will also return false thus disabling all the invokers.
 
 ----
-=== Demo Creating a CompositeCommand ===
+### Demo Creating a CompositeCommand 
 
 Now let's implement a CompositeCommand. First lets look at the changes we made to our application.
 
   * Open the Shell
-{{{
+
+```
 <Window x:Class="PluralsightPrismDemo.Shell"
 	 xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
 	 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
@@ -1290,12 +1338,13 @@ Now let's implement a CompositeCommand. First lets look at the changes we made t
     </DockPanel>
   </Grid>
 </Window>
-}}}
+```
 
-  * We added a new Toolbar Module which has a single view in it that has a single button in {{{<Button> Save All</Button>}}}
+  * We added a new Toolbar Module which has a single view in it that has a single button in `<Button> Save All</Button>`
 
   * We have modified the PeopleModule
-{{{
+
+```
 public class PeopleModule : IModule
 {
   private readonly IRegionManager _regionManager;
@@ -1334,24 +1383,29 @@ public class PeopleModule : IModule
     _container.RegisterType<IPersonView, PersonView>();
   }
 }
-}}}
+```
 
   * Now we implement the Save all function.
   * Create a new GlobalCommands class in our Infrastructure project
-{{{
+
+```
 public static class GlobalCommands
 {
   public static CompositeCommand SaveAllCommand = new CompositeCommand();
 }
-}}}
+```
+
   * Now open up the ToolbarView.xaml in our Toolbar Module and add a namespace {{{xmlns:inf="clr-namespace:Demo.Infrastructure;assembly=Demo.Infrastructure"}}}
   * Now set the command for the button
-{{{
+
+```
 <Button Command="{x:Static inf:GlobalCommands.SaveAllCommand}">Save All</Button>
-}}}
+```
+
   * Now we have to register our ViewModel for that CompositeCommand.
   * Open PersonViewModel in the People project and change the constructor to register the SaveCommand with the CompositeCommand
-{{{
+
+```
 public PersonViewModel(IPersonView view)
 	: base(view)
 {
@@ -1359,10 +1413,10 @@ public PersonViewModel(IPersonView view)
 
   GlobalCommands.SaveAllCommand.RegisterCommand(SaveCommand);
 }
-}}}
+```
 
 ----
-=== Event Aggregation ===
+### Event Aggregation 
 
   * Loosely coupled event based communication - The basic concept of Event Aggregation is that it is a loosely coupled event based communication mechanism.
   * Publisher and Subscribers - it is made up of publishers and subscribers. Publisher will execute an event and a subscriber will listen for that event
@@ -1372,8 +1426,8 @@ Prism has a build in support for EventAggregator by providing a core service whi
   * IEventAggregator - the event aggregator is responsible for locating and building events and for keeping the  collection of events in the system. Both Publishers and Subscribers need an instance of the EventAggregator and to get that instance just request it from the container.
   * Multicast Pub/Sub -  It provides multicast pub/sub functionality. This means that there can be multiple publishers that raise the same event, and there can be multiple subscribers listening to that same event.
   * Events are typed events deriving from EventBase - Events created by the Prism library are typed events. This means we can take advantage of the compile type checking, to check for error before we run the application.
-  * CompositePresentationEvent<T> -  this is the only class that Prism provides us with for creating events. This class maintains a list of subscribers and handles events dispatching to the subscribers.
-  *{{{<T>}}} is the required Payload -  the payload is what we want to send to the subscriber when the event is published.
+  * `CompositePresentationEvent<T>` -  this is the only class that Prism provides us with for creating events. This class maintains a list of subscribers and handles events dispatching to the subscribers.
+  *`<T>` is the required Payload -  the payload is what we want to send to the subscriber when the event is published.
 
 Lets look at some of the services that the EventAggregator provides.
   * Publish events - we can publish event, publishers raise an event by retrieving the event from the eventAggregator and then calling the publish method.
